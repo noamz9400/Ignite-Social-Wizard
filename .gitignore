@@ -1,0 +1,38 @@
+# ===== סודות — לעולם לא לגיט =====
+.env
+.env.local
+.env.production
+*.env
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+
+# ===== Alembic / DB =====
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== Node =====
+node_modules/
+dist/
+build/
+.cache/
+
+# ===== Build artifacts =====
+*.pyc
+*.pyo
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.vscode/
+.idea/
